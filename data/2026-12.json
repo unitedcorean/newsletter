@@ -7870,5 +7870,317 @@
         "press": "일간제주",
         "date": "Thu, 10 Dec 2026 12:13:25 GMT",
         "original_url": "https://www.ilganjeju.com/news/articleView.html?idxno=148582"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "국내 최초 태양광 단지제어 기술 국산화 및 원격 성능시험 성공 - 머니투데이",
+        "press": "머니투데이",
+        "date": "Fri, 11 Dec 2026 05:10:32 GMT",
+        "original_url": "https://www.mt.co.kr/policy/2026/12/11/2026121113592822329"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "신협, 폐전자제품 재활용 공로기후에너지환경부 장관상 - 더팩트",
+        "press": "더팩트",
+        "date": "Fri, 11 Dec 2026 01:35:40 GMT",
+        "original_url": "https://news.tf.co.kr/read/economy/2399909.htm"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "폐전자제품 20t 회수…쿠팡풀필먼트서비스, 기후에너지환경부 장관상 수상 - 파이낸셜뉴스",
+        "press": "파이낸셜뉴스",
+        "date": "Fri, 11 Dec 2026 01:43:16 GMT",
+        "original_url": "https://www.fnnews.com/news/202612111033171852"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "한화손해보험, ESG 자원순환 어워즈 기후에너지환경부 장관상 수상 - 보험신보",
+        "press": "보험신보",
+        "date": "Thu, 10 Dec 2026 23:25:58 GMT",
+        "original_url": "https://www.insweek.co.kr/news/articleView.html?idxno=73337"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "신협, ‘기후에너지환경부 장관상’ 수상…‘자원순환 활성화’ 기여 - 백세시대",
+        "press": "백세시대",
+        "date": "Fri, 11 Dec 2026 02:11:05 GMT",
+        "original_url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215280"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "한화손보, 자원순환 실천 공로 인정…기후에너지환경부 장관상 - 글로벌이코노믹",
+        "press": "글로벌이코노믹",
+        "date": "Fri, 11 Dec 2026 01:38:36 GMT",
+        "original_url": "https://www.g-enews.com/article/Economy/2026/12/202612110901259355a6e8311f64_1"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "로슈진단, 폐기 진단장비 재자원화 성과로 기후에너지환경부 장관 표창 - 의학신문",
+        "press": "의학신문",
+        "date": "Fri, 11 Dec 2026 01:48:47 GMT",
+        "original_url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018692"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "[게시판] 쿠팡CFS, 자원순환 실천 공로로 기후에너지환경부장관상 - 연합뉴스",
+        "press": "연합뉴스",
+        "date": "Fri, 11 Dec 2026 01:29:33 GMT",
+        "original_url": "https://www.yna.co.kr/view/AKR20261211057400030"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "기후에너지환경부, 전력망 건설이 지역주민의 소득으로··· 고창·장성에서 상생기반 전력망 추진 - 코리아방송",
+        "press": "코리아방송",
+        "date": "Fri, 11 Dec 2026 03:08:51 GMT",
+        "original_url": "https://www.hnlife.kr/news/articleView.html?idxno=351851"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "한화손보, 자원순환 공로로 기후에너지환경부 장관상 수상 - 뉴스핌",
+        "press": "뉴스핌",
+        "date": "Fri, 11 Dec 2026 01:16:00 GMT",
+        "original_url": "https://www.newspim.com/news/view/20261211000295"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "여주시, 4년 총력전 결실…기후에너지환경부 고시로 0.290㎢ 수변구역 풀려 - 인천일보",
+        "press": "인천일보",
+        "date": "Fri, 11 Dec 2026 02:40:00 GMT",
+        "original_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339158"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "유니슨, 육상풍력 공공트랙 신설 맞춰 국산 터빈 공급 확대 - 투데이에너지",
+        "press": "투데이에너지",
+        "date": "Fri, 11 Dec 2026 05:11:17 GMT",
+        "original_url": "http://www.todayenergy.kr/news/articleView.html?idxno=306838"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전력거래소, 인버터 발전설비 계통전압 유지 능력 첫 확인 - 투데이에너지",
+        "press": "투데이에너지",
+        "date": "Fri, 11 Dec 2026 05:11:04 GMT",
+        "original_url": "http://www.todayenergy.kr/news/articleView.html?idxno=306842"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "식스티헤르츠, 일본 전력시장용 AI 입찰 시스템 개발 - 인더스트리뉴스",
+        "press": "인더스트리뉴스",
+        "date": "Fri, 11 Dec 2026 05:20:28 GMT",
+        "original_url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91340"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "나주 전력거래소서 당진 태양광 원격 제어…국산화 성공 - 뉴시스",
+        "press": "뉴시스",
+        "date": "Fri, 11 Dec 2026 01:12:28 GMT",
+        "original_url": "https://www.newsis.com/view/NISX20261211_0003905003"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "식스티헤르츠, 일본 전력시장 AI 입찰 시스템 개발…2027년 사업화 추진 - 비건뉴스",
+        "press": "비건뉴스",
+        "date": "Fri, 11 Dec 2026 04:03:30 GMT",
+        "original_url": "https://www.vegannews.co.kr/news/article.html?no=420132"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "시노펙스, 전기차 배터리용 FPCB 모듈 첫 양산 출하 - 딜사이트",
+        "press": "딜사이트",
+        "date": "Fri, 11 Dec 2026 00:17:09 GMT",
+        "original_url": "https://dealsite.co.kr/articles/174497"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "전고체 배터리 상용화 속도전…中 당국, '안전 표준 제정' 첫 회의 개최 - 더구루",
+        "press": "더구루",
+        "date": "Fri, 11 Dec 2026 02:43:10 GMT",
+        "original_url": "https://www.theguru.co.kr/news/article.html?no=110935"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "1~10월 전기차 배터리 전해액 적재량 146만 5000톤…25.0% 증가 - elec4",
+        "press": "elec4",
+        "date": "Fri, 11 Dec 2026 05:18:57 GMT",
+        "original_url": "https://elec4.co.kr/contents/article_detail?article_idx=38866&s_cate=36"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "배터리협회 “14억대 비위 의혹 적발”...산업부, 별도 감사 - 전기신문",
+        "press": "전기신문",
+        "date": "Fri, 11 Dec 2026 01:31:34 GMT",
+        "original_url": "https://www.electimes.com/news/articleView.html?idxno=375965"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "[모닝 리포트] \"LG엔솔, 美 ESS 공급 부족에 수혜 기대…'매수' 유지\" - 뉴스핌",
+        "press": "뉴스핌",
+        "date": "Fri, 11 Dec 2026 00:43:00 GMT",
+        "original_url": "https://www.newspim.com/news/view/20261211000207"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "배터리 가격 상승으로 ESS 설치 비용 하락세 둔화 - ESG경제",
+        "press": "ESG경제",
+        "date": "Fri, 11 Dec 2026 04:15:56 GMT",
+        "original_url": "https://www.esgeconomy.com/news/articleView.html?idxno=17744"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "커지는 배터리 전해액 시장…한국 점유율 6%로 하락 - 지디넷코리아",
+        "press": "지디넷코리아",
+        "date": "Fri, 11 Dec 2026 00:51:44 GMT",
+        "original_url": "https://zdnet.co.kr/view/?no=20261211095144"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "시노펙스, 전기차 배터리용 FPCB 모듈 첫 양산 출하…전장 시장 본격 공략 - 글로벌이코노믹",
+        "press": "글로벌이코노믹",
+        "date": "Fri, 11 Dec 2026 03:47:26 GMT",
+        "original_url": "https://www.g-enews.com/article/Economy/2026/12/20261211124117298920ae620e86_1"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "시높시스, 삼성SDI와 시뮬레이션 기반 배터리 제조 고도화 맞손 - 헬로티",
+        "press": "헬로티",
+        "date": "Fri, 11 Dec 2026 05:04:46 GMT",
+        "original_url": "https://www.hellot.net/news/article.html?no=117115"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "교통안전공단, 전기차 배터리 화재 초기 대응기술 고도화 나선다 - 국토일보",
+        "press": "국토일보",
+        "date": "Fri, 11 Dec 2026 03:36:49 GMT",
+        "original_url": "http://www.ikld.kr/news/articleView.html?idxno=345811"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "현대차·쉘·무와살랏 '오만 수소 동맹'…정규 노선 첫 수소버스 실증 닻 올린다 - 더구루",
+        "press": "더구루",
+        "date": "Fri, 11 Dec 2026 05:30:28 GMT",
+        "original_url": "https://theguru.co.kr/mobile/article.html?no=110968"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "인천시, 전략적 지원으로 꽃피우는 ‘수소 생태계’… 고등기술연구원과 민·관 협력으로 ‘수소생산 인프라’ 선도 - 전국매일신문",
+        "press": "전국매일신문",
+        "date": "Fri, 11 Dec 2026 04:42:36 GMT",
+        "original_url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321551"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "전력거래소, 신기술 판로지원 국무총리 표창…VPP 사업자 소통 강화 - 에너지경제신문",
+        "press": "에너지경제신문",
+        "date": "Thu, 10 Dec 2026 23:54:43 GMT",
+        "original_url": "https://www.ekn.kr/web/view.php?key=20261211021041838"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "스타스테크, 캐나다 퀘벡주 3개 지자체와 불가사리 친환경 제설제 실증사업 추진 - beSUCCESS",
+        "press": "beSUCCESS",
+        "date": "Fri, 11 Dec 2026 01:42:53 GMT",
+        "original_url": "https://besuccess.com/?p=188740"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "산업기술진흥원, 2026 코리아 테크 페스티벌 기술사업화 행사 - 이투뉴스",
+        "press": "이투뉴스",
+        "date": "Fri, 11 Dec 2026 04:48:14 GMT",
+        "original_url": "http://www.e2news.com/news/articleView.html?idxno=337032"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "한전, 나주 이전 12년간 8000억 원 투자 유치…공공혁신 최우수상 - 서울경제TV",
+        "press": "서울경제TV",
+        "date": "Fri, 11 Dec 2026 04:30:38 GMT",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612110111"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "스타스테크, 불가사리 친환경 제설제 캐나다 퀘벡 3개 도시 실증 추진 - 와우테일",
+        "press": "와우테일",
+        "date": "Fri, 11 Dec 2026 01:05:40 GMT",
+        "original_url": "https://wowtale.net/2026/12/11/269436/"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "한전, 지역 에너지산업 생태계 조성 성과 인정받았다 - 에너지데일리",
+        "press": "에너지데일리",
+        "date": "Fri, 11 Dec 2026 01:27:56 GMT",
+        "original_url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206067"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "불가사리로 만든 제설제, 캐나다 퀘벡 3개 도시 도로에서 이번 겨울 실증 - 플래텀(Platum)",
+        "press": "플래텀(Platum)",
+        "date": "Fri, 11 Dec 2026 00:52:52 GMT",
+        "original_url": "https://platum.kr/archives/300842"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "동서발전 지원 에너지 스타트업 3곳, 서울국제발명전시회 수상 - 한경매거진",
+        "press": "한경매거진",
+        "date": "Thu, 10 Dec 2026 06:46:00 GMT",
+        "original_url": "https://magazine.hankyung.com/money/article/202612102284c"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "스타스테크, 퀘벡서 제설제 실증 추진 - 한스경제",
+        "press": "한스경제",
+        "date": "Fri, 11 Dec 2026 01:13:20 GMT",
+        "original_url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893023"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "서부발전, 中企 기술 무상 이전 공로 산업통상부 장관 표창 - 인사이트에너지뉴스",
+        "press": "인사이트에너지뉴스",
+        "date": "Fri, 11 Dec 2026 01:52:32 GMT",
+        "original_url": "https://www.inenews.kr/news/articleView.html?idxno=37269"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "이온어스, 기술사업화 유공 산업통상부 장관 표창 - 디일렉",
+        "press": "디일렉",
+        "date": "Thu, 10 Dec 2026 10:14:44 GMT",
+        "original_url": "https://www.thelec.kr/news/articleView.html?idxno=66677"
     }
 ]
