@@ -7,6 +7,7 @@ gnews==0.4.0
 googlenewsdecoder==0.1.7
 selectolax<1.0 
 newspaper3k==0.2.8
+lxml[html-clean]==6.2.1
 
 # Language processing
 kiwipiepy==0.17.1
