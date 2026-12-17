@@ -13406,5 +13406,797 @@
         "press": "한국경제",
         "date": "Wed, 16 Dec 2026 00:50:03 GMT",
         "original_url": "https://www.hankyung.com/article/202612162886r"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "보령시, 기후에너지환경부에 ‘석탄발전 폐지지역 대체산업 육성’ 주요 과제 건의:중수청일보 - 중수청일보",
+        "press": "중수청일보",
+        "date": "Wed, 16 Dec 2026 21:06:39 GMT",
+        "original_url": "http://www.unionilbo.com/sub_read_amp.html?uid=2302605"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "위생방역본부, 기후에너지환경부 장관상 수상 - 농축유통신문",
+        "press": "농축유통신문",
+        "date": "Wed, 16 Dec 2026 12:06:43 GMT",
+        "original_url": "https://www.amnews.co.kr/news/articleView.html?idxno=76202"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "윤희신 태안군수, 기후에너지환경부에 석탄발전 폐지지역 지원 요청 - 아시아뉴스통신",
+        "press": "아시아뉴스통신",
+        "date": "Wed, 16 Dec 2026 15:00:00 GMT",
+        "original_url": "https://m.anewsa.com/article_sub3.php?number=3229226&type=&mobile="
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "기후에너지환경부, 시범적용 도시침수예보, 2030년까지 6개 광역 지방정부 자치구로 확대 - 뉴스파노라마",
+        "press": "뉴스파노라마",
+        "date": "Wed, 16 Dec 2026 17:27:20 GMT",
+        "original_url": "https://www.newspanorama.kr/news/articleView.html?idxno=948192"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "군포시, 기후에너지환경부 '폐기물 매립량 저감' 최우수기관 선정 - 경기종합뉴스",
+        "press": "경기종합뉴스",
+        "date": "Wed, 16 Dec 2026 22:42:11 GMT",
+        "original_url": "https://www.ggoverallnews.co.kr/news/articleView.html?idxno=142621"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "안산시, 기후에너지환경부 환경교육도시 지정 현판 받아 - 수도권지역뉴스",
+        "press": "수도권지역뉴스",
+        "date": "Wed, 16 Dec 2026 23:08:29 GMT",
+        "original_url": "https://www.mp-news.com/news/articleView.html?idxno=76757"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "기후부, 석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표 - 기후에너지경제",
+        "press": "기후에너지경제",
+        "date": "Wed, 16 Dec 2026 13:26:25 GMT",
+        "original_url": "https://www.efn.co.kr/news/articleView.html?idxno=3442"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "기후부 석탄 60기 폐지 부지 신산업 거점으로 키운다 - 중소기업신문",
+        "press": "중소기업신문",
+        "date": "Wed, 16 Dec 2026 12:36:55 GMT",
+        "original_url": "https://www.smedaily.co.kr/news/articleView.html?idxno=367628"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "한전KDN, 'ESG 자원순환 어워즈' 공공부문 기후에너지환경부 장관상 수상 - 컨슈머타임스",
+        "press": "컨슈머타임스",
+        "date": "Wed, 16 Dec 2026 21:50:00 GMT",
+        "original_url": "https://www.cstimes.com/news/articleView.html?idxno=732282"
+    },
+    {
+        "topic": "기후에너지환경부",
+        "keywords": "(기후부 OR 기후에너지환경부 OR 기후에너지부) (에너지)",
+        "title": "한전KDN, '자원순환 어워즈' 기후에너지환경부 장관상 수상 - 로이슈",
+        "press": "로이슈",
+        "date": "Wed, 16 Dec 2026 13:33:34 GMT",
+        "original_url": "https://www.lawissue.co.kr/view.php?ud=202612162200488168f34b3b3f63_12"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "빈센, 250kW급 선박용 수소연료전지 RINA 형식승인…아시아 최초 - 해사신문",
+        "press": "해사신문",
+        "date": "Thu, 17 Dec 2026 00:44:22 GMT",
+        "original_url": "http://www.haesanews.com/news/articleView.html?idxno=153948"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "세계 최초 수소연료전지 컨테이너선 진수 - 해양통신",
+        "press": "해양통신",
+        "date": "Wed, 16 Dec 2026 11:22:34 GMT",
+        "original_url": "https://oceanpress.co.kr/news/article.html?no=32119"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "대구서 수소전기택시 달릴 수 있을까…“응답하라 현대차” - 영남일보",
+        "press": "영남일보",
+        "date": "Wed, 16 Dec 2026 10:20:40 GMT",
+        "original_url": "https://m.yeongnam.com/view.php?key=20261216027317134"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "빈센, 선박용 수소연료전지 아시아 최초 RINA 형식승인 - 에너지안전신문",
+        "press": "에너지안전신문",
+        "date": "Thu, 17 Dec 2026 00:29:33 GMT",
+        "original_url": "https://www.esnews.kr/news/articleView.html?idxno=8000"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "노르웨이, 도로용 수소 트럭 충전 인프라 지원 접었다… 해운 분야는 계속 - 유스연합",
+        "press": "유스연합",
+        "date": "Thu, 17 Dec 2026 00:17:33 GMT",
+        "original_url": "https://www.youthassembly.kr/news/1075318"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "해외 청정수소 조달의 핵심 암모니아, 활용처는 물음표 [암모니아의 셈법 ②] - 월간수소경제",
+        "press": "월간수소경제",
+        "date": "Wed, 16 Dec 2026 23:55:00 GMT",
+        "original_url": "https://www.h2news.kr/news/articleView.html?idxno=14419"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "특징주, SFA-고체산화물 연료전지(SOFC) 테마 상승세에 1.54% ↑ - 매일경제 마켓",
+        "press": "매일경제 마켓",
+        "date": "Thu, 17 Dec 2026 00:06:20 GMT",
+        "original_url": "https://stock.mk.co.kr/news/view/1218996"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "경북도, 풍력·분산에너지·수소 3대 분야 6개 과제 성과 공유 - 뉴스핌",
+        "press": "뉴스핌",
+        "date": "Wed, 16 Dec 2026 22:19:00 GMT",
+        "original_url": "https://www.newspim.com/news/view/20261216001234"
+    },
+    {
+        "topic": "수소, 연료전지",
+        "keywords": "수소 OR 연료전지 OR 수전해 OR 개질",
+        "title": "경북도, 풍력·분산에너지·수소 신산업 육성 본격화 - 에너지프로슈머",
+        "press": "에너지프로슈머",
+        "date": "Wed, 16 Dec 2026 23:18:00 GMT",
+        "original_url": "https://www.energyprosumer.info/7000"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "\"원자력·방사선 규제, 국민 의견 듣는다\" 원안위, '국민제안' 창구 개설 - 머니투데이",
+        "press": "머니투데이",
+        "date": "Thu, 17 Dec 2026 00:41:43 GMT",
+        "original_url": "https://www.mt.co.kr/tech/2026/12/17/2026121709280022947"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "美 에너지부, 핵시설 15곳 원자력·AI 거점 전환 추진 - 에너지안전신문",
+        "press": "에너지안전신문",
+        "date": "Thu, 17 Dec 2026 00:03:52 GMT",
+        "original_url": "https://www.esnews.kr/news/articleView.html?idxno=7997"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "김동배 주불가리아대사, ‘코즐로두이 원전 설계 계약’ 서명식 참석 - 월드코리안뉴스",
+        "press": "월드코리안뉴스",
+        "date": "Thu, 17 Dec 2026 00:53:47 GMT",
+        "original_url": "https://www.worldkorean.net/news/articleView.html?idxno=58451"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "황정아, 원자력이용시설 내 방사성폐기물 저장에도 지역자원시설세 추진 - 세정일보",
+        "press": "세정일보",
+        "date": "Wed, 16 Dec 2026 22:57:21 GMT",
+        "original_url": "https://www.sejungilbo.com/news/articleView.html?idxno=61606"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "대전시, ‘원자력산업 상생협력 교류회’ 개최…SMR·원전 AI 적용 논의 - 신아일보",
+        "press": "신아일보",
+        "date": "Wed, 16 Dec 2026 23:40:03 GMT",
+        "original_url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095662"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "방사성폐기물 임시저장에도 지역자원시설세 부과 추진…원자력시설 소재지역 지원 강화 - 에너지데일리",
+        "press": "에너지데일리",
+        "date": "Wed, 16 Dec 2026 13:09:57 GMT",
+        "original_url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206257"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "나주 인공태양, 미래산업 성장동력으로…21일 핵융합 포럼 개최 - 아시아투데이",
+        "press": "아시아투데이",
+        "date": "Thu, 17 Dec 2026 00:23:44 GMT",
+        "original_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007010"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "한국도 ‘바다 위 원전’ 도전…한전기술 해양 SMR 승부수 - 시사저널",
+        "press": "시사저널",
+        "date": "Wed, 16 Dec 2026 23:27:02 GMT",
+        "original_url": "https://www.sisajournal.com/news/articleView.html?idxno=397819"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "`불을 켜는 땅, 경북의 에너지가 달라졌다` 경상북도, 원전 유치부터 햇빛소득까지 에너지 지도 다시 그렸다 - CBN뉴스",
+        "press": "CBN뉴스",
+        "date": "Wed, 16 Dec 2026 23:25:46 GMT",
+        "original_url": "http://m.icbnnews.com/view.php?idx=189422"
+    },
+    {
+        "topic": "원자력",
+        "keywords": "원자력 OR 원자로 OR 원전 OR 방폐물 OR SMR OR 핵융합 OR 핵연료",
+        "title": "핵융합으로 의료용 동위원소 만드는 샤인, 3억 달러 이상 투자유치 - 와우테일",
+        "press": "와우테일",
+        "date": "Wed, 16 Dec 2026 12:13:48 GMT",
+        "original_url": "https://wowtale.net/2026/12/16/269820/"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "[시론] ‘울산부유식해상풍력추진단’ 발족식을 보며 - 울산저널i",
+        "press": "울산저널i",
+        "date": "Wed, 16 Dec 2026 10:44:49 GMT",
+        "original_url": "https://www.usjournal.kr/news/newsview.php?ncode=1065609850944786"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "동서발전·전북도, 800MW급 서남권 해상풍력단지 조성 본격화 - 코리아포스트 한글판",
+        "press": "코리아포스트 한글판",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "original_url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90747"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "[울산] 울산 부유식 해상풍력 산업 속도...추진단 발족 - YTN",
+        "press": "YTN",
+        "date": "Wed, 16 Dec 2026 12:32:00 GMT",
+        "original_url": "https://m.ytn.co.kr/news_view.amp.php?param=0115_202612162132290177"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "통영 해상풍력 ‘갈등 완화’…“접점 찾는다” - KBS 뉴스",
+        "press": "KBS 뉴스",
+        "date": "Wed, 16 Dec 2026 10:50:00 GMT",
+        "original_url": "https://news.kbs.co.kr/news/view.do?ncd=8740686"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "[2026 경제대상 수상업체 탐방] 풍력발전 국산화 선도 - 제민일보",
+        "press": "제민일보",
+        "date": "Wed, 16 Dec 2026 15:11:00 GMT",
+        "original_url": "https://www.jemin.com/news/articleView.html?idxno=852288"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "한수원, 국내 해상풍력 산업 판 키운다...부안 800MW 시동 - 천지일보",
+        "press": "천지일보",
+        "date": "Wed, 16 Dec 2026 14:27:29 GMT",
+        "original_url": "https://www.newscj.com/news/articleView.html?idxno=3458208"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "서부발전, 글로벌 해상풍력 기업과 여수 문도 해상풍력 공동개발 - 일렉트릭파워",
+        "press": "일렉트릭파워",
+        "date": "Wed, 16 Dec 2026 08:56:00 GMT",
+        "original_url": "https://www.epj.co.kr/news/articleView.html?idxno=40038"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "울산 부유식 해상풍력 추진단 발족...협약식도 ‘디지털 전환’ - 에너지신문",
+        "press": "에너지신문",
+        "date": "Wed, 16 Dec 2026 10:18:41 GMT",
+        "original_url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230684"
+    },
+    {
+        "topic": "풍력",
+        "keywords": "풍력 OR 해상변전소",
+        "title": "캐나다 퀘벡 102MW 규모 ‘메스기그 우그주슨 2’ 풍력발전단지 상업운전 개시 - https://www.2news.co.kr/",
+        "press": "https://www.2news.co.kr/",
+        "date": "Wed, 16 Dec 2026 22:17:18 GMT",
+        "original_url": "https://www.2news.co.kr/news/articleView.html?idxno=35697"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "美 태양광 모듈값 들썩 \"오히려 좋아\"…탈중국 밭 일군 '한화·OCI' 미소 - 머니투데이",
+        "press": "머니투데이",
+        "date": "Wed, 16 Dec 2026 20:50:00 GMT",
+        "original_url": "https://www.mt.co.kr/industry/2026/12/17/2026121613421488556"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "한화솔루션, 美 태양광 법인 쪼갠다… 속내는 '기업가치 제고' - 디지털포스트",
+        "press": "디지털포스트",
+        "date": "Thu, 17 Dec 2026 00:45:18 GMT",
+        "original_url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61699"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "물류터미널을 재생에너지발전소로… 동서발전-로젠, 태양광 사업 확대 - 솔라투데이",
+        "press": "솔라투데이",
+        "date": "Thu, 17 Dec 2026 00:35:03 GMT",
+        "original_url": "https://www.solartodaymag.com/news/articleView.html?idxno=21340"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "마디미에너지, 밀러·한국재생에너지연구소와 지붕형 태양광 전용보험 활성화 '맞손' : 네이버 블로그 - Blog Naver",
+        "press": "Blog Naver",
+        "date": "Wed, 16 Dec 2026 23:00:46 GMT",
+        "original_url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224519759455&redirect=Dlog"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "에스케이에스이, ‘2026 대전 세계태양광총회 전시회’ 참가… 컬러·디자인형 BIPV 기술 공개 - 테크월드",
+        "press": "테크월드",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "original_url": "https://www.epnc.co.kr/news/articleView.html?idxno=411243"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "낮에 남은 태양광 전기로 밤에 난방…제주서 제로에너지주택 실증 - 전기신문",
+        "press": "전기신문",
+        "date": "Wed, 16 Dec 2026 10:06:19 GMT",
+        "original_url": "https://www.electimes.com/news/articleView.html?idxno=376180"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "동서발전, 물류터미널을 재생에너지 발전소로…로젠과 협업 - 연합뉴스",
+        "press": "연합뉴스",
+        "date": "Thu, 17 Dec 2026 00:28:31 GMT",
+        "original_url": "https://www.yna.co.kr/view/AKR20261217040900057"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "中, ‘태양광 재벌’ 주궁산 회장·GCL시스템통합 조사… 공시 위반 혐의 - 글로벌이코노믹",
+        "press": "글로벌이코노믹",
+        "date": "Wed, 16 Dec 2026 21:15:00 GMT",
+        "original_url": "https://www.g-enews.com/article/World/2026/12/2026121622205170690c8c1c064d_1"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "태양광 폐모듈 재활용 국내기술 개발…소재 99.8% 회수·분리시간 5.4초 - 에너지프로슈머",
+        "press": "에너지프로슈머",
+        "date": "Wed, 16 Dec 2026 22:53:00 GMT",
+        "original_url": "https://www.energyprosumer.info/6998"
+    },
+    {
+        "topic": "태양광",
+        "keywords": "태양광 OR 결정질실리콘 OR 무기박막 OR 유기박막 OR 탠덤태양전지 OR 페로브스카이트",
+        "title": "농사 지으며 태양광 발전으로 추가 소득…최대 23년 간 가능 - 정책브리핑",
+        "press": "정책브리핑",
+        "date": "Wed, 16 Dec 2026 07:27:15 GMT",
+        "original_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978122&pWise=sub&pWiseSub=C2"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "버려지는 LFP 배터리도 돈 되는 자원으로…포항시, '재활용 기술개발 실증센터' 첫 삽 - 아이뉴스24",
+        "press": "아이뉴스24",
+        "date": "Thu, 17 Dec 2026 00:31:12 GMT",
+        "original_url": "http://www.inews24.com/view/2038226"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "1500평 양파밭에 발전소 글로벌 ESS 시장 '정조준' - 머니투데이",
+        "press": "머니투데이",
+        "date": "Wed, 16 Dec 2026 18:00:00 GMT",
+        "original_url": "https://www.mt.co.kr/industry/2026/12/17/2026121619454224752"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "에코프로, 전기차 넘어 로봇·ESS·반도체 시장 공략…\"차세대 소재 사업화\" - 서울경제TV",
+        "press": "서울경제TV",
+        "date": "Thu, 17 Dec 2026 00:17:45 GMT",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612170043"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "한국세라믹기술원, 국산 표준물질로 K-배터리 품질 경쟁력 높인다 - 전자신문",
+        "press": "전자신문",
+        "date": "Thu, 17 Dec 2026 00:05:00 GMT",
+        "original_url": "https://www.etnews.com/20261216000275"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "현대모비스, 스페인 배터리 공장 첫 노동자위원회 출범…현지 고용 250명 돌파 - 더구루",
+        "press": "더구루",
+        "date": "Thu, 17 Dec 2026 00:01:27 GMT",
+        "original_url": "https://www.theguru.co.kr/mobile/article.html?no=111180"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "\"보조배터리 화재 신고, 4년 사이 10배 급증\" - 연합뉴스TV",
+        "press": "연합뉴스TV",
+        "date": "Wed, 16 Dec 2026 20:54:00 GMT",
+        "original_url": "https://www.yonhapnewstv.co.kr/news/MYH20261217055427EK9"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "[아듀 2026] 전기차 부진에 ESS 승부수…K배터리 체질 전환 - IT조선",
+        "press": "IT조선",
+        "date": "Wed, 16 Dec 2026 22:00:00 GMT",
+        "original_url": "https://it.chosun.com/news/articleView.html?idxno=3000000003258"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "에코프로, 5대 핵심기술 사업화 속도…로봇·ESS·반도체로 시장 확대 - 아시아투데이",
+        "press": "아시아투데이",
+        "date": "Thu, 17 Dec 2026 00:50:41 GMT",
+        "original_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007114"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "보조배터리 화재 사고 급증…대중교통 반입 기준 확인해야 - 뉴스로드",
+        "press": "뉴스로드",
+        "date": "Wed, 16 Dec 2026 23:50:21 GMT",
+        "original_url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69706"
+    },
+    {
+        "topic": "ESS",
+        "keywords": "에너지저장 OR ESS OR 열저장 OR 배터리 OR 압축공기",
+        "title": "한국소비자원·공정위, '리튬배터리 화재 위험' 경고…\"대중교통 이용 시 반입기준 꼭 확인\" - 비즈월드",
+        "press": "비즈월드",
+        "date": "Wed, 16 Dec 2026 22:23:00 GMT",
+        "original_url": "http://www.bizwnews.com/news/articleView.html?idxno=155456"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전력거래소, AI로 재생에너지 100GW 시대 대비 - 머니투데이",
+        "press": "머니투데이",
+        "date": "Thu, 17 Dec 2026 00:51:29 GMT",
+        "original_url": "https://www.mt.co.kr/policy/2026/12/17/2026121709351952558"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "[기획] 아프리카 송전망 750억 달러…한국 전력기기 돌파구는 - 에너지안전신문",
+        "press": "에너지안전신문",
+        "date": "Wed, 16 Dec 2026 21:31:58 GMT",
+        "original_url": "https://www.esnews.kr/news/articleView.html?idxno=7990"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전력기기 호황에 생산기반 넓힌다…HD현대일렉트릭, 5919억 투자 - 이코노미톡뉴스",
+        "press": "이코노미톡뉴스",
+        "date": "Wed, 16 Dec 2026 20:50:00 GMT",
+        "original_url": "https://www.economytalk.kr/news/articleView.html?idxno=425924"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전력거래소, 재생에너지 100GW 대비... 전력망 운영에 AI 도입 - 뉴스워커",
+        "press": "뉴스워커",
+        "date": "Thu, 17 Dec 2026 00:32:50 GMT",
+        "original_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520243"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "그리드위즈, AI 배전망 ESS 2차 공모에서 3개 배전선로 사업자 선정 - 전기신문",
+        "press": "전기신문",
+        "date": "Wed, 16 Dec 2026 16:03:51 GMT",
+        "original_url": "https://www.electimes.com/news/articleView.html?idxno=376186"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "AI 데이터센터가 바꾼 전력시장…산일전기·비에이치아이에 매수 몰리나 - 핀포인트뉴스",
+        "press": "핀포인트뉴스",
+        "date": "Wed, 16 Dec 2026 20:22:43 GMT",
+        "original_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514986"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전기를 소비하는 건물에서 전력망을 관리하는 건물로…중국의 에너지 전환 실험 - https://www.climatepol.com/",
+        "press": "https://www.climatepol.com/",
+        "date": "Wed, 16 Dec 2026 22:44:50 GMT",
+        "original_url": "https://www.climatepol.com/news/articleView.html?idxno=39212"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전력기기·전선 관련주 온도차…효성중공업 218만원선, HD현대일렉트릭·일진전기 상승 - CBC뉴스",
+        "press": "CBC뉴스",
+        "date": "Thu, 17 Dec 2026 00:41:56 GMT",
+        "original_url": "https://www.cbci.co.kr/news/articleView.html?idxno=636993"
+    },
+    {
+        "topic": "전력",
+        "keywords": "전력 (기기 OR 계통 OR 시장 OR 기자재) OR 화력발전 OR 터빈 OR 혼소 OR 송배전 OR 그리드",
+        "title": "전력거래소, AI 대전환…재생에너지 100GW 시대 대비 - 뉴시스",
+        "press": "뉴시스",
+        "date": "Thu, 17 Dec 2026 00:40:11 GMT",
+        "original_url": "https://www.newsis.com/view/NISX20261217_0003912614"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "가스안전公 경기동부, 다문화가정에 이천쌀 180kg 나눔 - 에너지플랫폼뉴스",
+        "press": "에너지플랫폼뉴스",
+        "date": "Wed, 16 Dec 2026 06:59:10 GMT",
+        "original_url": "http://www.e-platform.net/news/articleView.html?idxno=107950"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "전기안전컨설팅, 수송동에 사랑의 라면 50박스 기탁 - 전북제일신문",
+        "press": "전북제일신문",
+        "date": "Thu, 17 Dec 2026 00:08:05 GMT",
+        "original_url": "https://www.jbjnews.com/news/articleView.html?idxno=334434"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "한국전기안전공사 원주횡성지사, 후원금 전달 - 원주신문",
+        "press": "원주신문",
+        "date": "Thu, 17 Dec 2026 00:02:44 GMT",
+        "original_url": "http://www.iwjnews.com/news/articleView.html?idxno=73450"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "가스안전공사 경기동부지사, 다문화가족 지원…지역 가스안전 협력 강화 - 에너지데일리",
+        "press": "에너지데일리",
+        "date": "Wed, 16 Dec 2026 12:27:28 GMT",
+        "original_url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206255"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "가스기술공사, 내년도 안전경영책임계획 심의·의결 - 에너지타임즈",
+        "press": "에너지타임즈",
+        "date": "Wed, 16 Dec 2026 14:12:00 GMT",
+        "original_url": "https://www.energytimes.kr/news/articleView.html?idxno=71827"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "가스안전公 경기동부지사, 이천시장과 면담 갖고 내년 협력 방안 논의 - 이투뉴스",
+        "press": "이투뉴스",
+        "date": "Wed, 16 Dec 2026 12:00:49 GMT",
+        "original_url": "http://www.e2news.com/news/articleView.html?idxno=337208"
+    },
+    {
+        "topic": "에너지안전",
+        "keywords": "(에너지 OR 가스 OR 전기 OR ESS) 안전 OR 안전성평가",
+        "title": "국민연금·LX·전기안전공사, 김장김치 3250kg 기부 - 전민일보",
+        "press": "전민일보",
+        "date": "Wed, 16 Dec 2026 05:23:09 GMT",
+        "original_url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452364"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "'역대 최대 국비 8542억 확보' 여수시, 산업 대전환·체류형 관광도시 조성 '박차' - 프레시안",
+        "press": "프레시안",
+        "date": "Wed, 16 Dec 2026 21:01:00 GMT",
+        "original_url": "https://www.pressian.com/pages/articles/2026121615200791460"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "EU 탄소시장 개편, 철강·시멘트·화학 투자 지도 바꾸나 - 기후에너지경제",
+        "press": "기후에너지경제",
+        "date": "Wed, 16 Dec 2026 13:18:41 GMT",
+        "original_url": "https://www.efn.co.kr/news/articleView.html?idxno=3439"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "암모니아만으로 열 공급… 탄소 배출 `0` 연소기 국내 첫 개발 [마린 유니콘] - 부산일보",
+        "press": "부산일보",
+        "date": "Wed, 16 Dec 2026 08:38:50 GMT",
+        "original_url": "https://www.busan.com/view/busan/view.php?code=2026121617380753044"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "충남TP, 탄소중립실증인프라구축사업 기업지원 성과 공유 - 엠뉴스",
+        "press": "엠뉴스",
+        "date": "Wed, 16 Dec 2026 13:51:50 GMT",
+        "original_url": "https://www.cmni.news/news/articleView.html?idxno=200443"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "버려지는 탄소의 재발견...첨단소재 공급망 해법 찾는다 - 수소신문",
+        "press": "수소신문",
+        "date": "Wed, 16 Dec 2026 08:59:08 GMT",
+        "original_url": "https://www.hydrogennews.co.kr/news/articleView.html?idxno=5412"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "산림 국제감축사업 표준 마련…개도국 산림탄소사업 체계화 - 한국영농신문",
+        "press": "한국영농신문",
+        "date": "Wed, 16 Dec 2026 14:57:33 GMT",
+        "original_url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72881"
+    },
+    {
+        "topic": "자원, CCUS",
+        "keywords": "탄소 (포집 OR 저장) OR 온실가스 OR 자원순환 OR CCS OR CCU OR 지중저장 OR 재자원화 OR (천연가스 OR 유가스 OR 핵심광물) (개발 OR 운송)",
+        "title": "헬스장 보충제가 탄소중립 해결사로… UNIST, '크레아틴' 탄소 수송관 막힘 억제 기술 개발 - 아시아경제",
+        "press": "아시아경제",
+        "date": "Wed, 16 Dec 2026 23:52:54 GMT",
+        "original_url": "https://www.asiae.co.kr/article/2026121708525432202"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "삼익기전, 사출성형용 열회수 히트펌프 일본 수출·국내 직판 추진 - 한국경제",
+        "press": "한국경제",
+        "date": "Thu, 17 Dec 2026 00:00:04 GMT",
+        "original_url": "https://www.hankyung.com/article/202612164055O"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "유럽 12개국 주택용 히트펌프 판매량 11% 증가 - 투데이에너지",
+        "press": "투데이에너지",
+        "date": "Wed, 16 Dec 2026 23:30:00 GMT",
+        "original_url": "http://www.todayenergy.kr/news/articleView.html?idxno=307083"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "삼익기전, 日 수출용 열회수 히트펌프 ‘서모루프 HP’ 국내 직판 추진 - 서울경제TV",
+        "press": "서울경제TV",
+        "date": "Thu, 17 Dec 2026 00:00:12 GMT",
+        "original_url": "https://www.sentv.co.kr/article/view/sentv202612160187"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "삼익기전, 일본 수출용 열회수 히트펌프 국내 직판 추진 - 전자신문",
+        "press": "전자신문",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "original_url": "https://www.etnews.com/20261216000408"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "1000RT 이하 대용량 수열원 히트펌프 국가표준 제정된다 - 이투뉴스",
+        "press": "이투뉴스",
+        "date": "Wed, 16 Dec 2026 12:03:38 GMT",
+        "original_url": "http://www.e2news.com/news/articleView.html?idxno=337210"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "대용량 수열원 히트펌프 국가표준 마련...보급 확대 속도 - 수소신문",
+        "press": "수소신문",
+        "date": "Wed, 16 Dec 2026 11:58:26 GMT",
+        "original_url": "https://www.hydrogennews.co.kr/news/articleView.html?idxno=5415"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "사출성형 금형 폐열로 수지 말린다… 삼익기전, 열회수 히트펌프 ‘서모루프 HP’ 일본 수출·국내 직판 추진 - 이코노미스트",
+        "press": "이코노미스트",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "original_url": "https://economist.co.kr/article/view/ecn202612160057"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "삼익기전, 일본 수출용 열회수 히트펌프 국내 직판 추진 - 경상일보",
+        "press": "경상일보",
+        "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "original_url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075391"
+    },
+    {
+        "topic": "에너지수요관리",
+        "keywords": "히트펌프 OR 전동기 OR 유체기기 OR 전력변환 OR VPP OR 에너지효율 OR 수요자원 OR 수요반응",
+        "title": "대용량 수열원 히트펌프 KS 제정 추진… 1000RT까지 표준 범위 확대 - 에너지프로슈머",
+        "press": "에너지프로슈머",
+        "date": "Wed, 16 Dec 2026 22:37:00 GMT",
+        "original_url": "https://www.energyprosumer.info/6996"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "경기혁신센터, 올해 스타트업에 총 59억 투자…누적 291억 집행 - 머니투데이",
+        "press": "머니투데이",
+        "date": "Wed, 16 Dec 2026 23:52:49 GMT",
+        "original_url": "https://www.mt.co.kr/future/2026/12/16/2026121613442540939"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "팜유 부산물로 석탄 대체연료 개발… 네이서, 투자 유치 - 서울경제",
+        "press": "서울경제",
+        "date": "Wed, 16 Dec 2026 20:30:00 GMT",
+        "original_url": "https://www.sedaily.com/article/20127535"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "버려지던 농·임업 부산물 750만 톤을 에너지로…한전, 실증 착수 - 이코노미톡뉴스",
+        "press": "이코노미톡뉴스",
+        "date": "Wed, 16 Dec 2026 23:20:00 GMT",
+        "original_url": "https://www.economytalk.kr/news/articleView.html?idxno=425926"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "복기왕, “미래 친환경 플랜트 해외 수주, 현지 실증·사업화 전주기 지원으로 돌파해야” - 충청메시지",
+        "press": "충청메시지",
+        "date": "Wed, 16 Dec 2026 14:25:55 GMT",
+        "original_url": "https://www.ccmessage.kr/news/articleView.html?idxno=128133"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "켄텍 학부생 5팀... ‘모두의창업’ 2라운드 진출 - 뉴스워커",
+        "press": "뉴스워커",
+        "date": "Thu, 17 Dec 2026 00:05:23 GMT",
+        "original_url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520238"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "브릴스, 카타르 AI 팩토리 구축 참여…중동 사업 본격화 - 매일일보",
+        "press": "매일일보",
+        "date": "Thu, 17 Dec 2026 00:02:52 GMT",
+        "original_url": "https://www.m-i.kr/news/articleView.html?idxno=2032068"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "AI 팩토리 짓는 칼코어, 3,100만 유로 시드 투자유치 - 와우테일",
+        "press": "와우테일",
+        "date": "Wed, 16 Dec 2026 12:23:46 GMT",
+        "original_url": "https://wowtale.net/2026/12/16/269822/"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "중기부 장관 만난 `오늘수거`…기후테크 규제 개선 촉구 - 디지털데일리",
+        "press": "디지털데일리",
+        "date": "Wed, 16 Dec 2026 10:09:53 GMT",
+        "original_url": "https://www.ddaily.co.kr/page/view/2026121618292060092"
+    },
+    {
+        "topic": "기술사업화",
+        "keywords": "기후테크 OR 에너지 (벤처 OR 스타트업 OR 사업화)",
+        "title": "경기창조경제혁신센터, 올해 신규 투자 59억 원 집행…투자기업 후속 투자 1300억 원 유치 - beSUCCESS",
+        "press": "beSUCCESS",
+        "date": "Wed, 16 Dec 2026 08:43:54 GMT",
+        "original_url": "https://besuccess.com/?p=188921"
     }
 ]
